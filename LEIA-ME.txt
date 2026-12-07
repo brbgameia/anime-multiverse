@@ -1,0 +1,10 @@
+ANIME MULTIVERSE — GITHUB PAGES / MOBILE
+
+1. Extraia o ZIP. Envie os arquivos da pasta extraída (não o ZIP) para a raiz de um repositório público chamado anime-multiverse no GitHub.
+2. Settings > Pages > Build and deployment > Source: Deploy from a branch > main > / (root) > Save.
+3. Abra o endereço informado por Pages, normalmente https://SEU-USUARIO.github.io/anime-multiverse/.
+4. No iPhone, abra no Safari, toque em Compartilhar > Adicionar à Tela de Início. Se a opção estiver disponível, ative Abrir como app da web.
+5. Para jogar offline, abra o site com internet e aguarde a mensagem de disponibilidade offline; o navegador pode limpar seus arquivos locais, então mantenha backups.
+6. Exporte o save do PC e transfira o JSON pelo iCloud Drive ou outro meio. No celular toque em Importar e selecione o arquivo. Não há sincronização automática.
+
+A IA local depende de Ollama/ComfyUI no computador e não é incluída no GitHub Pages. O modo padrão funciona sem esses serviços. O jogo é single-player. Não publique saves pessoais. Publicação pública de conteúdo de franquias depende dos direitos/licenças aplicáveis mesmo sem monetização.
